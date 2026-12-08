@@ -1,5 +1,5 @@
-<img width="1912" height="960" alt="Screenshot 2026-12-08 144050" src="https://github.com/user-attachments/assets/86d25e87-a078-4fd3-ac2e-1eddc0491eab" /># Ex.05 Complex Problem: Restaurant Website
-## Date:
+Restaurant Website
+## Date: 08/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
